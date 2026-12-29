@@ -1,0 +1,17 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>India City Drive</title>
+<style>/* STYLE */</style></head><body>
+<canvas id=view></canvas>
+<div id=menu><div id=stamp><small id=region></small><strong id=area></strong><small>4 × 4 km &nbsp; / &nbsp; 16 km²</small></div>
+<div id=side><div class=brand><i></i> INDIA CITY DRIVE &nbsp; / &nbsp; 03</div><h1>REAL<br><em>STREETS</em></h1>
+<div class=label>Choose city</div><div id=cities><button>Gandhinagar</button><button>Kanpur</button><button>Sultanpur</button></div>
+<div class=label>Drive mode</div><div class=row><select id=mode aria-label="Drive mode"></select></div>
+<p id=brief></p><div class=row><select id=diff aria-label=Difficulty><option>Easy</option><option>Medium</option><option>Hard</option><option>Custom</option></select><button id=setup>Drive settings</button></div>
+<button class=primary id=start>Start free drive</button><button id=continue hidden>Continue saved drive</button><div class=links><button class=link id=guide>How to play</button><button class=link id=atlas>Explore map</button><button class=link id=offline>Save offline</button></div>
+</div></div>
+<div id=race hidden><div class=panel id=stats><b id=goal></b><span id=info></span></div><div class=panel id=nav><button id=cam>2D</button><button id=reset>Reset</button><button id=pause>Pause</button></div><canvas id=mini width=396 height=396></canvas><div class=panel id=speed></div><div id=msg hidden></div><div id=actions hidden><button id=swap>Enter</button><button id=engine>Start engine</button></div><div id=touch><div><button data-key=a aria-label=Left>◀</button><button data-key=d aria-label=Right>▶</button></div><div id=walkPerks hidden><button data-key=run>Run</button><button id=jump>Jump</button></div><div><button id=brake data-key=s>Brake<br>Rev</button><button id=pedal data-key=w>Drive</button></div></div></div>
+<div hidden id=mapclose></div><div id=popup hidden><article id=card></article></div>
+<div id=credit><a href="https://www.openstreetmap.org/copyright" target=_blank>© OpenStreetMap contributors</a> · <button class=link style="font-size:12px" id=about>Map data</button></div>
+<script>/* ENGINE */</script>
+<script id="osm" type="application/json">MAP_DATA</script>
+<script>/* GAME */</script>
+</body></html>
